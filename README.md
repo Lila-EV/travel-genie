@@ -15,6 +15,7 @@ Built with Ruby on Rails, Hotwire and [RubyLLM](https://rubyllm.com).
 - **Save from chat:** ask TravelGenie to save a suggestion and it adds it to the trip.
 - **Weather:** current conditions, or a daily forecast for dates up to about two weeks ahead.
 - **Trip items:** add, edit and delete them yourself, and tag them *Accommodations*, *Food*, *Activities* or *Things to pack*.
+- 
 
 ## Tech stack
 
@@ -107,17 +108,6 @@ Trips also have one attached image, and trip items can have tags.
 | `/trips/:trip_id/trip_items/new` | Add an item |
 | `/trip_items/:id/edit` | Edit an item |
 
-## Project structure
-
-```
-app/
-├── controllers/   trips, chats, messages, trip items, pages
-├── models/        User, Trip, Chat, Message, TripItem
-├── tools/         AI tools (weather, saving items)
-├── views/         ERB templates and Turbo Streams
-└── assets/        SCSS and images
-config/            routes, RubyLLM setup, environments
-db/                schema, migrations, seeds
 ```
 
 ## Roadmap ideas
@@ -127,16 +117,16 @@ db/                schema, migrations, seeds
 - Show a loading state, or stream replies, while the assistant is thinking.
 - Move AI calls into a background job.
 
+---
+
+## 🌍 [Visit the app here!](https://ai-travel-assistant-a1cea809ab6d.herokuapp.com/)
+
 ## Contributors
 
-- [@ceronediana](https://github.com/ceronediana)
-- [@Lila-EV](https://github.com/Lila-EV)
-- [@jessames](https://github.com/jessames)
+[@ceronediana](https://github.com/ceronediana) • [@Lila-EV](https://github.com/Lila-EV) • [@jessames](https://github.com/jessames)
 
 ---
 
 Started from the [Le Wagon Rails templates](https://github.com/lewagon/rails-templates).
 
----
 
-## 🌍 [Visit the app here!](https://ai-travel-assistant-a1cea809ab6d.herokuapp.com/)
