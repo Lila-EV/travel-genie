@@ -117,8 +117,6 @@ Trips also have one attached image, and trip items can have tags.
 - Show a loading state, or stream replies, while the assistant is thinking.
 - Move AI calls into a background job.
 
----
-
 ## 🌍 [Visit the app here!](https://ai-travel-assistant-a1cea809ab6d.herokuapp.com/)
 
 ## Contributors
