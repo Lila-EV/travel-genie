@@ -26,9 +26,7 @@ Built with Ruby on Rails, Hotwire and [RubyLLM](https://rubyllm.com).
 | AI | RubyLLM 1.2 with OpenAI `gpt-4.1-mini` |
 | Weather | [Open-Meteo](https://open-meteo.com) geocoding and forecast APIs (no key needed) |
 | Authentication | Devise |
-| Images | Active Storage with Cloudinary in development |
-| Markdown | Kramdown (GFM) with Rouge highlighting |
-| Tags | acts-as-taggable-on |
+| Images | Active Storage with Cloudinary |
 | Jobs, cache, cable | Solid Queue, Solid Cache, Solid Cable |
 
 ## How a message works
