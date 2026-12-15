@@ -128,8 +128,6 @@ db/                schema, migrations, seeds
 - Harden access control and input handling.
 - Show a loading state, or stream replies, while the assistant is thinking.
 - Move AI calls into a background job.
-- Improve weather lookups and error messages.
-- Tidy up unused files and code.
 
 ## Contributors
 
