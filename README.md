@@ -106,8 +106,6 @@ Trips also have one attached image, and trip items can have tags.
 | `/chats/:chat_id/messages` (POST) | Send a message |
 | `/trips/:trip_id/trip_items/new` | Add an item |
 | `/trip_items/:id/edit` | Edit an item |
-```
----
 
 ## Roadmap ideas
 
