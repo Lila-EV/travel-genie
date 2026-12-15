@@ -15,7 +15,6 @@ Built with Ruby on Rails, Hotwire and [RubyLLM](https://rubyllm.com).
 - **Save from chat:** ask TravelGenie to save a suggestion and it adds it to the trip.
 - **Weather:** current conditions, or a daily forecast for dates up to about two weeks ahead.
 - **Trip items:** add, edit and delete them yourself, and tag them *Accommodations*, *Food*, *Activities* or *Things to pack*.
-- 
 
 ## Tech stack
 
@@ -107,8 +106,8 @@ Trips also have one attached image, and trip items can have tags.
 | `/chats/:chat_id/messages` (POST) | Send a message |
 | `/trips/:trip_id/trip_items/new` | Add an item |
 | `/trip_items/:id/edit` | Edit an item |
-
 ```
+---
 
 ## Roadmap ideas
 
